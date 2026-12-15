@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/vf8nQX1h1I",
-  "sha256": "bef45f61b57fe8edbb7baee38b505f592d7cade611a0544aebd01266bb7e0d67",
+  "versionCode": 6,
+  "versionName": "1.4.1",
+  "apkUrl": "https://aka.doubaocdn.com/s/UzVhl5NUNo",
+  "sha256": "86447e430baebd9c459f2e0dd9a68d5ce9ef7dd74ae6b2be3d7fc36a0298a1e1",
   "publishedAt": "2026-12-15",
-  "notes": "新增输入框长按编辑菜单：粘贴、全选、复制、剪切、删除。\n新增应用内更新检测：启动自动检查，发现新版本可直接下载并安装。"
+  "notes": "上下文长度默认 1M，输出上限默认 128K；两处均可直接点选常用档位，也支持手动输入。旧版本里的 0 只会迁移一次。"
 }
