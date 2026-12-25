@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.1",
-  "apkUrl": "https://aka.doubaocdn.com/s/UzVhl5NUNo",
-  "sha256": "86447e430baebd9c459f2e0dd9a68d5ce9ef7dd74ae6b2be3d7fc36a0298a1e1",
-  "publishedAt": "2026-12-15",
-  "notes": "上下文长度默认 1M，输出上限默认 128K；两处均可直接点选常用档位，也支持手动输入。旧版本里的 0 只会迁移一次。"
+  "versionCode": 7,
+  "versionName": "1.4.2",
+  "apkUrl": "https://aka.doubaocdn.com/s/aat8eMBPeQ",
+  "sha256": "b3480cf310eafbdd1fce824e5c683990380de5d4a135bae5dd00238da65fa934",
+  "publishedAt": "2026-12-25",
+  "notes": "流式输出更顺滑：稳定内容块冻结复用、只重解析末尾，帧率更稳；上滑回看历史不再被拽回底部，新增「回到底部」按钮。"
 }
