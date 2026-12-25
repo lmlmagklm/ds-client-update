@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.2",
-  "apkUrl": "https://aka.doubaocdn.com/s/aat8eMBPeQ",
-  "sha256": "b3480cf310eafbdd1fce824e5c683990380de5d4a135bae5dd00238da65fa934",
+  "versionCode": 8,
+  "versionName": "1.4.3",
+  "apkUrl": "https://aka.doubaocdn.com/s/eRS7LNXMR1",
+  "sha256": "3ded79ea07ae203cc5a37a73843ec387be86863b20ed40bf8314dc10f76d3638",
   "publishedAt": "2026-12-25",
-  "notes": "流式输出更顺滑：稳定内容块冻结复用、只重解析末尾，帧率更稳；上滑回看历史不再被拽回底部，新增「回到底部」按钮。"
+  "notes": "正文改为学术论文默认字体（中文宋体、西文 Times New Roman 风格、标题黑体）；更换新鲸鱼图标；修复本地端口变化导致历史记录看不见的问题，分支与消息落盘更稳（3 秒检查点、损坏自动修复、持久存储申请）。"
 }
