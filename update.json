@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.4.4",
-  "apkUrl": "https://aka.doubaocdn.com/s/tFVcU1rzgZ",
-  "sha256": "205e751e75870ec8bc410aaa9702a0b565aacbc959a0a7e2082daff8cfe74501",
+  "versionCode": 10,
+  "versionName": "1.4.5",
+  "apkUrl": "https://aka.doubaocdn.com/s/xjI4RrOKRm",
+  "sha256": "7cc1d205a4f1d67d6b28783ffe0a5eee1d199b7d562dd2550bf12dc34e1ed21b",
   "publishedAt": "2026-12-26",
-  "notes": "新增 HTML/SVG 代码块「代码 / 预览」切换，沙盒 iframe 可渲染并运行（支持全屏，隔离父页面与本地数据）；思考完成后自动折叠为「已思考（用时 N 秒）」，历史思考默认折叠；更新检测同时读取两个镜像取最高版本，Android 端启动发现新版本会自动下载并拉起系统安装器（同版本 12 小时内自动尝试一次）。"
+  "notes": "新增会话模式：每个对话可一键切换为「只聊天模式」，彻底关闭全部工具（请求不携带 tools，系统提示不含工具/技能指令，隐藏智能搜索，剥离历史工具块，跳过压缩与长文本工具），与网页端纯聊天一致；旧会话按工具调用记录自动归类；侧边栏主列表只显示智能体会话，「只聊天模式」入口进入三级菜单只列纯聊天记录并支持新建；导入历史 ZIP 与分享链接时可选择导入为只聊天模式或智能体模式。"
 }
