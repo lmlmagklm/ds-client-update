@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.4.6",
-  "apkUrl": "https://aka.doubaocdn.com/s/pS4Z2PzRbh",
-  "sha256": "8770f6c509e6c5ca9580b42722a563ff2040f21a7c02142a203343ec517b9a06",
+  "versionCode": 12,
+  "versionName": "1.4.7",
+  "apkUrl": "https://aka.doubaocdn.com/s/uSWnK7FYPG",
+  "sha256": "1b6e7edd499d926497f99557010e333dbbee67872ee0fe5db44334151fef9230",
   "publishedAt": "2026-12-26",
-  "notes": "附件入口对齐官方样式：加号展开拍照、相册、文件面板，关闭按钮与语音按钮并列，相册图片与通用文件选择分开；修复推理思考块在空启动、别名字段或事件名缺省时不显示、不逐字累积的问题，思考折叠标题与展开后正文稳定落库；智能体回答不再主动罗列内部工具名、参数或调用协议，保留实际工具调用链路。"
+  "notes": "修复深度思考、图片、文件或长回答打断时反复出现 network error 且卡在正在思考的问题：流中途断开会自动重试最多 2 次，已生成的思考或正文会保留，正文中断自动带前缀续写，不重复生成也不丢字；重试耗尽后显示中文断流提示与继续生成按钮。安卓本地反代补写 chunked 结束块并禁用透明 gzip 缓冲，避免 WebView 把上游断流显示成英文 network error。"
 }
