@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.4.3",
-  "apkUrl": "https://aka.doubaocdn.com/s/eRS7LNXMR1",
-  "sha256": "3ded79ea07ae203cc5a37a73843ec387be86863b20ed40bf8314dc10f76d3638",
-  "publishedAt": "2026-12-25",
-  "notes": "正文改为学术论文默认字体（中文宋体、西文 Times New Roman 风格、标题黑体）；更换新鲸鱼图标；修复本地端口变化导致历史记录看不见的问题，分支与消息落盘更稳（3 秒检查点、损坏自动修复、持久存储申请）。"
+  "versionCode": 9,
+  "versionName": "1.4.4",
+  "apkUrl": "https://aka.doubaocdn.com/s/tFVcU1rzgZ",
+  "sha256": "205e751e75870ec8bc410aaa9702a0b565aacbc959a0a7e2082daff8cfe74501",
+  "publishedAt": "2026-12-26",
+  "notes": "新增 HTML/SVG 代码块「代码 / 预览」切换，沙盒 iframe 可渲染并运行（支持全屏，隔离父页面与本地数据）；思考完成后自动折叠为「已思考（用时 N 秒）」，历史思考默认折叠；更新检测同时读取两个镜像取最高版本，Android 端启动发现新版本会自动下载并拉起系统安装器（同版本 12 小时内自动尝试一次）。"
 }
