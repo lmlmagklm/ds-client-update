@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.4.5",
-  "apkUrl": "https://aka.doubaocdn.com/s/xjI4RrOKRm",
-  "sha256": "7cc1d205a4f1d67d6b28783ffe0a5eee1d199b7d562dd2550bf12dc34e1ed21b",
+  "versionCode": 11,
+  "versionName": "1.4.6",
+  "apkUrl": "https://aka.doubaocdn.com/s/JUZsUJxrjt",
+  "sha256": "b9d58f8cd315f44dbd7ae0d9a07a1fff725d58aff37a813c429edeabf9776c97",
   "publishedAt": "2026-12-26",
-  "notes": "新增会话模式：每个对话可一键切换为「只聊天模式」，彻底关闭全部工具（请求不携带 tools，系统提示不含工具/技能指令，隐藏智能搜索，剥离历史工具块，跳过压缩与长文本工具），与网页端纯聊天一致；旧会话按工具调用记录自动归类；侧边栏主列表只显示智能体会话，「只聊天模式」入口进入三级菜单只列纯聊天记录并支持新建；导入历史 ZIP 与分享链接时可选择导入为只聊天模式或智能体模式。"
+  "notes": "附件入口对齐官方样式：加号展开拍照、相册、文件面板，关闭按钮与语音按钮并列，相册图片与通用文件选择分开；修复推理思考块在空启动、别名字段或事件名缺省时不显示、不逐字累积的问题，思考折叠标题与展开后正文稳定落库。"
 }
